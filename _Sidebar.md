@@ -1,0 +1,1 @@
+![bitcoin:1GwvLW9qJ8uaYjew3cFvPiqxViWhuU1pKT](https://svn.code.sf.net/p/bitcoin/code/trunk)
